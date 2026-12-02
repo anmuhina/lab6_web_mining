@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Аналоги для магистерской: HR-помощник</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+        th { background: #f4f4f4; }
+        a { color: #0066cc; }
+    </style>
+</head>
+<body>
+    <h1>Собранные аналоги: Интеллектуальный помощник HR</h1>
+    <table>
+        <tr>
+            <th>Источник</th>
+            <th>Заголовок</th>
+            <th>Автор</th>
+            <th>Аннотация (фрагмент)</th>
+            <th>Ссылка</th>
+        </tr>
+        {% for a in articles %}
+        <tr>
+            <td>{{ a['source'] }}</td>
+            <td>{{ a['title'] }}</td>
+            <td>{{ a['author'] }}</td>
+            <td>{{ a['abstract'] }}</td>
+            <td><a href="{{ a['url'] }}" target="_blank">Открыть</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
